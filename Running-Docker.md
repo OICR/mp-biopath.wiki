@@ -5,7 +5,7 @@ https://docs.docker.com/engine/getstarted/step_one/
 ##Create container
 
 ```bash
-docker build -t mp-biopath - < Dockerfile
+docker build -t mpbiopath .
 ```
 
 ##Run commands in container
