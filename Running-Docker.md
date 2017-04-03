@@ -11,5 +11,5 @@ docker build -t mpbiopath .
 ##Run commands in container
 
 ```bash
-docker run -it mp-biopath /bin/bash
+docker run -it mpbiopath /bin/bash
 ```
