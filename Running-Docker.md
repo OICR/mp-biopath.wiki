@@ -8,13 +8,13 @@ https://docs.docker.com/engine/getstarted/step_one/
 docker pull oicr/mpbiopath:0.0.3
 ```
 
-##Create container
+## Create container
 
 ```bash
 docker build -t mpbiopath .
 ```
 
-##Run commands in container
+## Run commands in container
 
 ```bash
 docker run -it mpbiopath /bin/bash
