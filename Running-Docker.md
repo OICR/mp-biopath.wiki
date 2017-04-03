@@ -2,6 +2,12 @@
 
 https://docs.docker.com/engine/getstarted/step_one/
 
+## Use built container
+
+```bash
+docker pull oicr/mpbiopath:0.0.3
+```
+
 ##Create container
 
 ```bash
