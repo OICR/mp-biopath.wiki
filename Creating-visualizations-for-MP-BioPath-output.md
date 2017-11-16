@@ -7,7 +7,20 @@ Number of groups (k-means) will need to be changed directly in the R-script. An 
 All output files will be in .svg format.
 
 ### Ensure that create_visuals.R is in the same folder (REQUIRED for make_output_files.py to run)
+## Usage
+### For heatmap (only) output:
 
+`python make_output_files.py [MP-BioPath output file] -p [list of pathways with colours file] -o [output name prefix]`
+
+### For heatmap, t-SNE plot (-t) and Kaplan Meier survival curve (-k) output:
+
+`python make_output_files.py [MP-BioPath output file] -p [list of pathways with colours file] -o [output name prefix] -t -k`
+
+### For **no** heatmap output (-h):
+
+`python make_output_files.py [MP-BioPath output file] -p [list of pathways with colours file] -o [output name prefix] -h`
+
+## Notes
 By default, you must provide both:
 - MP-BioPath output file
 - -p --pathway_list: List of pathways with their assigned colours
@@ -18,19 +31,6 @@ Optional parameters:
 - -k --kaplan: Will produce Kaplan Meier survival curve if specified (Default = FALSE)
 - -t --tsne: Will produce t-SNE plot if specified (Default = FALSE)
 - -h --help: Lists all options
-
-### For heatmap (only) output:
-
-`python make_output_files.py [MP-BioPath output file] -p [list of pathways with colours file] -o [output name prefix]`
-
-### For heatmap, t-SNE plot (-t) and Kaplan Meier survival curve (-k) output:
-
-`python make_output_files.py [MP-BioPath output file] -p [list of pathways with colours file] -o [output name prefix] -t -k`
-
-
-### For **no** heatmap output (-h):
-
-`python make_output_files.py [MP-BioPath output file] -p [list of pathways with colours file] -o [output name prefix] -h`
 
 ## Note about Kaplan Meier curve:
 At the time this script was written, there was no clinical data for the donors. In order to create the Kaplan Meier curve, a toy data set is used. Check R script for name of file. 
